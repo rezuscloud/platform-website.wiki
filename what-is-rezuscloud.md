@@ -29,8 +29,8 @@ Personal means self-managed, not single-user. An enterprise with 200 engineers c
 
 This page is the high-level introduction. For everything technical, continue in the docs:
 
-- **Get it running** — [install RezusCloud and bootstrap your first cluster](https://github.com/rezuscloud/rezuscloud/wiki/getting-started/index.md).
-- **How it works** — the [architecture](https://github.com/rezuscloud/rezuscloud/wiki/concepts/architecture.md) and [API design](https://github.com/rezuscloud/rezuscloud/wiki/concepts/api-design.md).
-- **Reference** — the [CLI](https://github.com/rezuscloud/rezuscloud/wiki/reference/cli.md) and [versioning](https://github.com/rezuscloud/rezuscloud/wiki/reference/versioning.md).
+- **Get it running** — [install RezusCloud and bootstrap your first cluster](/docs/tutorials/install-and-first-cluster).
+- **How it works** — the [architecture](/docs/concepts/architecture) and [API design](/docs/concepts/api-design).
+- **Reference** — the [CLI](/docs/reference/cli) and [versioning](/docs/reference/versioning).
 - **Decisions** — the architectural decision records (co-located with the code).
 - **Live demo** — the RezusCloud management plane running at [demo.rezus.cloud](https://demo.rezus.cloud) (login: `admin` / `changeme`).
